@@ -1,0 +1,6 @@
+{
+  "name": "UMBRA — Soins • Beauté • Précision",
+  "description": "Sélection rigoureuse de produits cosmétiques et soins quotidiens. Authenticité garantie, conseils ciblés et livraison 58 wilayas en Algérie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
